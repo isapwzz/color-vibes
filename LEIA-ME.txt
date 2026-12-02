@@ -1,0 +1,31 @@
+COLOR VIBE - REDE SOCIAL
+
+Arquivos:
+- index.php: página única do site.
+- style.css: cores e aparência do site.
+- logo.png: logo enviada.
+- salvar.php: recebe e grava os dados do formulário.
+- banco.sql: cria o banco de dados e a tabela.
+
+COMO ABRIR:
+1. Instale/abra o XAMPP.
+2. Inicie Apache e MySQL.
+3. Coloque a pasta color_vibe dentro de C:\xampp\htdocs.
+4. Abra http://localhost/phpmyadmin
+5. Importe o arquivo banco.sql na aba Importar.
+6. Abra http://localhost/color_vibe/
+
+O formulário possui 3 campos: nome, e-mail e mensagem.
+Os dados são gravados na tabela mensagens do banco color_vibe.
+
+PALETA DE CORES:
+Roxo: #8B35C9
+Fundo lilás: #F5EEFC
+Texto: #342044
+Azul: #A9DDF5
+Rosa/vermelho: #F04452
+Laranja: #FF922E
+
+HISTÓRIA:
+A Color Vibe nasceu com a ideia de aproximar pessoas por meio da comunicação,
+permitindo compartilhar pensamentos, novidades, fotos e experiências.

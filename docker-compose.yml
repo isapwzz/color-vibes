@@ -1,0 +1,41 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: colorvibe_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: color-vibe
+      MYSQL_USER: colorvibe
+      MYSQL_PASSWORD: troque_esta_senha
+    ports:
+      - "3310:3306"
+    volumes:
+      - colorvibe_data:/var/lib/mysql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: colorvibe_pma
+    restart: unless-stopped
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+    ports:
+      - "8082:80"
+    depends_on:
+      - mysql
+
+  php:
+    build: .
+    container_name: colorvibe_php
+    restart: unless-stopped
+    ports:
+      - "8083:80"
+    volumes:
+      - ./:/var/www/html
+    depends_on:
+      - mysql
+
+volumes:
+  colorvibe_data:

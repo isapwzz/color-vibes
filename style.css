@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5EEFC;
+    color: #342044;
+}
+
+header {
+    background: #8B35C9;
+    color: white;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.marca img {
+    width: 65px;
+    height: auto;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #A9DDF5;
+}
+
+.bemvindo {
+    background: linear-gradient(
+        120deg,
+        #8B35C9,
+        #F04452,
+        #FF922E
+    );
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.bemvindo h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.bemvindo p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #A9DDF5;
+    color: #342044;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+main {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+main h2 {
+    color: #8B35C9;
+    text-align: center;
+    margin-bottom: 25px;
+    margin-top: 15px;
+}
+
+.publicacao {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.publicacao h3 {
+    color: #F04452;
+    margin-bottom: 12px;
+}
+
+.publicacao p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.publicacao span {
+    color: #8B35C9;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d7c5e8;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    margin-top: 10px;
+    align-self: flex-start;
+    background: #8B35C9;
+    color: white;
+}
+
+form button:hover {
+    background: #F04452;
+}
+
+.mensagem-sucesso {
+    color: #238044;
+    font-weight: bold;
+}
+
+.mensagem-erro {
+    color: #D12D3D;
+    font-weight: bold;
+}
+
+footer {
+    background: #8B35C9;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .bemvindo h2 {
+        font-size: 27px;
+    }
+    .mensagem-sucesso {
+    background: #d4f7dc;
+    color: #14532d;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.mensagem-erro {
+    background: #fde2e2;
+    color: #7f1d1d;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+}
